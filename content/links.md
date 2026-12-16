@@ -1,7 +1,7 @@
 ---
 title: 友情链接
 date: 2026-12-09
-modified: 2026-12-09
+modified: 2026-12-16
 lang: zh
 i18nKey: links
 translations:
@@ -18,3 +18,8 @@ description: "本站友情链接：价值投资相关网站。"
 - [The Rational Walk](https://rationalwalk.com) — 价值投资写作，涵盖商业、投资与伯克希尔相关内容。
 - [Buffett's Tips](https://buffettstips.com) — John M. Longo（罗格斯大学商学院）维护的巴菲特相关资源站。
 - [Granite Firm](https://granitefirm.com) — Andy Lin 的美股长期投资研究。
+- [The Investor's Podcast](https://www.theinvestorspodcast.com) — Preston Pysh 与 Stig Brodersen 的价值投资播客，设有巴菲特入门专题。
+- [The Fifth Person](https://fifthperson.com) — 来自新加坡的价值投资教育与股票研究站。
+- [The Acquirer's Multiple](https://acquirersmultiple.com) — Tobias Carlisle 的价值投资研究与播客，他是《The Acquirer's Multiple》一书作者。
+- [Steady Compounding](https://steadycompounding.com) — Thomas Chua 的长期投资写作，设有巴菲特致股东信专架。
+- [Good Investing](https://www.good-investing.net) — Tilman Versch 的价值投资资源与播客，整理有伯克希尔免费资源页。

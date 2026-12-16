@@ -1,7 +1,7 @@
 ---
 title: Links
 date: 2026-12-09
-modified: 2026-12-09
+modified: 2026-12-16
 lang: en
 i18nKey: links
 translations:
@@ -18,3 +18,8 @@ Value-investing sites related to this archive. To suggest a link exchange, conta
 - [The Rational Walk](https://rationalwalk.com) — Value-investing writing on business, investing and Berkshire Hathaway.
 - [Buffett's Tips](https://buffettstips.com) — Buffett-related resources by John M. Longo of Rutgers Business School.
 - [Granite Firm](https://granitefirm.com) — Long-term US growth-stock research by Andy Lin.
+- [The Investor's Podcast](https://www.theinvestorspodcast.com) — Value-investing podcast by Preston Pysh and Stig Brodersen, with a Warren Buffett starter pack.
+- [The Fifth Person](https://fifthperson.com) — Value-investing education and stock research from Singapore.
+- [The Acquirer's Multiple](https://acquirersmultiple.com) — Value-investing research and podcast by Tobias Carlisle, author of The Acquirer's Multiple.
+- [Steady Compounding](https://steadycompounding.com) — Long-term investing writing by Thomas Chua, with a Warren Buffett letters shelf.
+- [Good Investing](https://www.good-investing.net) — Value-investing resources and podcast by Tilman Versch, including a free Berkshire Hathaway resources page.
