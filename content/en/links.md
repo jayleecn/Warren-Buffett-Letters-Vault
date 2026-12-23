@@ -1,7 +1,7 @@
 ---
 title: Links
 date: 2026-12-09
-modified: 2026-12-16
+modified: 2026-12-23
 lang: en
 i18nKey: links
 translations:
@@ -23,3 +23,6 @@ Value-investing sites related to this archive. To suggest a link exchange, conta
 - [The Acquirer's Multiple](https://acquirersmultiple.com) — Value-investing research and podcast by Tobias Carlisle, author of The Acquirer's Multiple.
 - [Steady Compounding](https://steadycompounding.com) — Long-term investing writing by Thomas Chua, with a Warren Buffett letters shelf.
 - [Good Investing](https://www.good-investing.net) — Value-investing resources and podcast by Tilman Versch, including a free Berkshire Hathaway resources page.
+- [Novel Investor](https://novelinvestor.com) — Compounding investing wisdom by Jon, including notes on Buffett's partnership letters.
+- [Value Investing World](https://valueinvestingworld.substack.com) — Curated value-investing reading by Joe Koster, with a resources page of Buffett and Munger material.
+- [Base Hit Investing](https://basehitinvesting.substack.com) — Value-investing writing by John Huber of Saber Capital, whose fund is modeled on the Buffett partnerships.

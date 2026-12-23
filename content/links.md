@@ -1,7 +1,7 @@
 ---
 title: 友情链接
 date: 2026-12-09
-modified: 2026-12-16
+modified: 2026-12-23
 lang: zh
 i18nKey: links
 translations:
@@ -23,3 +23,6 @@ description: "本站友情链接：价值投资相关网站。"
 - [The Acquirer's Multiple](https://acquirersmultiple.com) — Tobias Carlisle 的价值投资研究与播客，他是《The Acquirer's Multiple》一书作者。
 - [Steady Compounding](https://steadycompounding.com) — Thomas Chua 的长期投资写作，设有巴菲特致股东信专架。
 - [Good Investing](https://www.good-investing.net) — Tilman Versch 的价值投资资源与播客，整理有伯克希尔免费资源页。
+- [Novel Investor](https://novelinvestor.com) — Jon 的投资智慧写作，含巴菲特合伙人时期信件的读书笔记。
+- [Value Investing World](https://valueinvestingworld.substack.com) — Joe Koster 精选的价值投资阅读，资源页收录巴菲特与芒格相关材料。
+- [Base Hit Investing](https://basehitinvesting.substack.com) — Saber Capital 的 John Huber 的价值投资写作，其基金以巴菲特合伙企业为蓝本。
